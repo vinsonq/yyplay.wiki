@@ -1,6 +1,6 @@
 1.本地安装git   https://git-scm.com/downloads
 
-2.去官网注册gitbug账户
+2.去官网注册github账户
 
 3.第一次上传代码到GitHub
 打开idea，通过File->Settings打开设置面板进行设置，如图：
